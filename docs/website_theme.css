@@ -52,7 +52,7 @@ d-byline {
 d-appendix {
   --heading-size:    15px;
   --heading-color:   #274060;
-  --text-size:       0.8em;
+  --text-size:       20px;
   --text-color:      #0C141D;
 }
 
@@ -88,18 +88,24 @@ h1 {
   font-size: 50px;
 }
 
-/*change buttons on homepage*/
-.btn-outline-dark {
-    background-color: transparent; 
-    color: #274060;
-    border: 1px solid;
-    border-color: #274060;
+/* Change buttons on homepage (Desktop & Mobile) */
+.btn-outline-dark,
+.btn-outline-light {
+    background-color: transparent !important; 
+    color: #274060 !important;
+    border: 1px solid #274060 !important;
 }
 
-.btn-outline-dark:hover {
-    background-color: #274060;
-    border-color: #274060;
-    color: #EDF7F6;
+/* Hover (Desktop) & Tap/Focus (Mobile) */
+.btn-outline-dark:hover,
+.btn-outline-dark:active,
+.btn-outline-dark:focus,
+.btn-outline-light:hover,
+.btn-outline-light:active,
+.btn-outline-light:focus {
+    background-color: #274060 !important;
+    border-color: #274060 !important;
+    color: #EDF7F6 !important;
 }
 
 /*change url color */
@@ -107,6 +113,27 @@ a {
   color: #335C81;
 }
 
-a:hover {
-  color: #274060;
+/* Hover (Desktop) & Tap/Focus (Mobile) */
+a:hover,
+a:active,
+a:focus {
+  color: #274060; /* Slightly darker shade for hover/tap feedback */
+  text-decoration: underline;
+}
+
+d-article a,
+d-article a:visited,
+d-article a:link,
+d-article p a,
+d-article li a {
+  color: #335C81 !important;
+  border-bottom: none !important; /* Distill uses border-bottom for underlines */
+  text-decoration: none !important;
+}
+
+d-article a:hover,
+d-article a:active,
+d-article a:focus {
+  color: #274060 !important;
+  border-bottom: 1px solid #274060 !important; /* Optional underline on hover */
 }

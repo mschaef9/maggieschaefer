@@ -94,8 +94,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
   <!--  https://schema.org/Article -->
-  <meta property="article:published" itemprop="datePublished" content="2026-12-07"/>
-  <meta property="article:created" itemprop="dateCreated" content="2026-12-07"/>
+  <meta property="article:published" itemprop="datePublished" content="2026-12-09"/>
+  <meta property="article:created" itemprop="dateCreated" content="2026-12-09"/>
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
   <meta property="og:title" content="Maggie Schaefer: Publications"/>
@@ -111,7 +111,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","date","output"]}},"value":[{"type":"character","attributes":{},"value":["Publications"]},{"type":"character","attributes":{},"value":["2026-12-07"]},{"type":"character","attributes":{},"value":["distill::distill_article"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","date","output"]}},"value":[{"type":"character","attributes":{},"value":["Publications"]},{"type":"character","attributes":{},"value":["2026-12-09"]},{"type":"character","attributes":{},"value":["distill::distill_article"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2231,7 +2231,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   d-appendix {
     --heading-size:    15px;
     --heading-color:   #274060;
-    --text-size:       0.8em;
+    --text-size:       20px;
     --text-color:      #0C141D;
   }
 
@@ -2267,18 +2267,24 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     font-size: 50px;
   }
 
-  /*change buttons on homepage*/
-  .btn-outline-dark {
-      background-color: transparent; 
-      color: #274060;
-      border: 1px solid;
-      border-color: #274060;
+  /* Change buttons on homepage (Desktop & Mobile) */
+  .btn-outline-dark,
+  .btn-outline-light {
+      background-color: transparent !important; 
+      color: #274060 !important;
+      border: 1px solid #274060 !important;
   }
 
-  .btn-outline-dark:hover {
-      background-color: #274060;
-      border-color: #274060;
-      color: #EDF7F6;
+  /* Hover (Desktop) & Tap/Focus (Mobile) */
+  .btn-outline-dark:hover,
+  .btn-outline-dark:active,
+  .btn-outline-dark:focus,
+  .btn-outline-light:hover,
+  .btn-outline-light:active,
+  .btn-outline-light:focus {
+      background-color: #274060 !important;
+      border-color: #274060 !important;
+      color: #EDF7F6 !important;
   }
 
   /*change url color */
@@ -2286,8 +2292,29 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: #335C81;
   }
 
-  a:hover {
-    color: #274060;
+  /* Hover (Desktop) & Tap/Focus (Mobile) */
+  a:hover,
+  a:active,
+  a:focus {
+    color: #274060; /* Slightly darker shade for hover/tap feedback */
+    text-decoration: underline;
+  }
+
+  d-article a,
+  d-article a:visited,
+  d-article a:link,
+  d-article p a,
+  d-article li a {
+    color: #335C81 !important;
+    border-bottom: none !important; /* Distill uses border-bottom for underlines */
+    text-decoration: none !important;
+  }
+
+  d-article a:hover,
+  d-article a:active,
+  d-article a:focus {
+    color: #274060 !important;
+    border-bottom: 1px solid #274060 !important; /* Optional underline on hover */
   }</style>
   <style type="text/css">
   /* base style */
@@ -2464,7 +2491,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"Publications","authors":[],"publishedDate":"2026-12-07T00:00:00.000-05:00"}
+{"title":"Publications","authors":[],"publishedDate":"2026-12-09T00:00:00.000-05:00"}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2508,36 +2535,68 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <embed src="files/BES_Poster.pdf" width="100%" height="600px" type="application/pdf" />
 </div>
 <h2 id="blog-posts">Blog Posts</h2>
-<a href="https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid" target="_blank">You smell like you might eat me! How ladybeetle stink can fix your aphid problems</a>
+<h3 id="you-smell-like-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid-problems"><a href="https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid" target="_blank">“You smell like you might eat me! How ladybeetle stink can fix your aphid problems”</a></h3>
 <div class="layout-chunk" data-layout="l-body">
-<iframe src="https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid" width="624" height="400px" data-external="1">
-</iframe>
+<a href="https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid" target="_blank" style="text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<img src="https://entomology.umd.edu/sites/default/files/articles/seminar-blog_herman_fall-26_pic-1.jpg" style="width: 100%; height: 250px; object-fit: cover; display: block;"/>
+<div style="padding: 12px 16px; background: #fff;">
+<div style="font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;">entomology.umd.edu</div>
+<div style="font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;">[Seminar Blog] You smell like you might eat me! How ladybeetle stink can fix your aphid problems | Department of Entomology | University of Maryland</div>
 </div>
-<a href="https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species" target="_blank">Predicting the Insecticide Sensitivity of Endangered Beetle Species</a>
-<div class="layout-chunk" data-layout="l-body">
-<iframe src="https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species" width="624" height="400px" data-external="1">
-</iframe>
+</a>
 </div>
-<a href="https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers" target="_blank">A Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat</a>
+<h3 id="predicting-the-insecticide-sensitivity-of-endangered-beetle-species"><a href="https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species" target="_blank">“Predicting the Insecticide Sensitivity of Endangered Beetle Species”</a></h3>
 <div class="layout-chunk" data-layout="l-body">
-<iframe src="https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers" width="624" height="400px" data-external="1">
-</iframe>
+<a href="https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species" target="_blank" style="text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<img src="https://entomology.umd.edu/sites/default/files/news/pyrethroids-topical-toxicity-beetles.png" style="width: 100%; height: 250px; object-fit: cover; display: block;"/>
+<div style="padding: 12px 16px; background: #fff;">
+<div style="font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;">entomology.umd.edu</div>
+<div style="font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;">Predicting the Insecticide Sensitivity of Endangered Beetle Species | Department of Entomology | University of Maryland</div>
+<div style="font-size: 14px; color: #444; line-height: 1.4;">There is currently a decline in insect biodiversity, with many species going extinct at an unprecedented rate.</div>
+</div>
+</a>
+</div>
+<h3 id="a-career-through-public-engagement-and-science-alumna-dr.-holly-menningers-reflections-at-the-university-of-maryland-entomology-retreat"><a href="https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers" target="_blank">“A Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat”</a></h3>
+<div class="layout-chunk" data-layout="l-body">
+<a href="https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers" target="_blank" style="text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<img src="https://entomology.umd.edu/sites/default/files/news/ento-retreat-menninger-fall-2024-1.jpg" style="width: 100%; height: 250px; object-fit: cover; display: block;"/>
+<div style="padding: 12px 16px; background: #fff;">
+<div style="font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;">entomology.umd.edu</div>
+<div style="font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;">A Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat | Department of Entomology | University of Maryland</div>
+</div>
+</a>
 </div>
 <h2 id="media-coverage">Media coverage</h2>
-<a href="https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow" target="_blank">Schaefer named a Maryland Forestry Foundation Mel Noland Fellow</a>
+<h3 id="schaefer-named-a-maryland-forestry-foundation-mel-noland-fellow"><a href="https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow" target="_blank">Schaefer named a Maryland Forestry Foundation Mel Noland Fellow</a></h3>
 <div class="layout-chunk" data-layout="l-body">
-<iframe src="https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow" width="624" height="400px" data-external="1">
-</iframe>
+<a href="https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow" target="_blank" style="text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<img src="https://entomology.umd.edu/sites/default/files/articles/ms-headshot_mel-fellow.jpg" style="width: 100%; height: 250px; object-fit: cover; display: block;"/>
+<div style="padding: 12px 16px; background: #fff;">
+<div style="font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;">entomology.umd.edu</div>
+<div style="font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;">Schaefer named a Maryland Forestry Foundation Mel Noland Fellow | Department of Entomology | University of Maryland</div>
+<div style="font-size: 14px; color: #444; line-height: 1.4;">Congratulations are in order for Maggie Schaefer, MS student in the Burghardt Lab, who was named a</div>
 </div>
-<a href="https://www.gcamerica.org/publications/publicationdetails/pid/10190" target="_blank">GCA Scholars Report: 2026</a>
-<div class="layout-chunk" data-layout="l-body">
-<iframe src="https://www.gcamerica.org/publications/publicationdetails/pid/10190" width="624" height="400px" data-external="1">
-</iframe>
+</a>
 </div>
-<a href="https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/" target="_blank">Ehrenfeld Award 2025</a>
+<h3 id="gca-scholars-report-2026-page-31"><a href="https://www.gcamerica.org/publications/publicationdetails/pid/10190" target="_blank">GCA Scholars Report: 2026 (page 31)</a></h3>
 <div class="layout-chunk" data-layout="l-body">
-<iframe src="(https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/" width="624" height="400px" data-external="1">
-</iframe>
+<a href="https://www.gcamerica.org/publications/publicationdetails/pid/10190" target="_blank" style="text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<img src="images/gca_cover.png" style="width: 100%; height: 250px; object-fit: cover; display: block;"/>
+<div style="padding: 12px 16px; background: #fff;">
+<div style="font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;">www.gcamerica.org</div>
+<div style="font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;">GCA Scholars Report: 2026</div>
+</div>
+</a>
+</div>
+<h3 id="ehrenfeld-award-2025"><a href="https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/" target="_blank">Ehrenfeld Award 2025</a></h3>
+<div class="layout-chunk" data-layout="l-body">
+<a href="https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/" target="_blank" style="text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+<img src="images/esa_shot.jpeg" style="width: 100%; height: 250px; object-fit: cover; display: block;"/>
+<div style="padding: 12px 16px; background: #fff;">
+<div style="font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;">esa.org</div>
+<div style="font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;">Ehrenfeld Award 2025 – Urban Ecosystem Ecology</div>
+</div>
+</a>
 </div>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->

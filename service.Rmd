@@ -28,5 +28,5 @@ knitr::include_graphics("images/eso_shot.jpg")
 I frequently volunteer with the Insect Zoo at the University of Maryland College Park, attending events at nature centers, elementary schools, and even local events on campus.
 
 ```{r echo=FALSE, out.width="100%"}
-knitr::include_graphics("images/outreach+kelsey.jpg")
+knitr::include_graphics("images/outreach_kelsey.jpg")
 ```

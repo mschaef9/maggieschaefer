@@ -1,18 +1,57 @@
 ---
 title: "Publications"
-#description: |
-# A new article created using the Distill format.
-#author:
-#  - name: Nora Jones 
-#    url: https://example.com/norajones
-#    affiliation: Spacely Sprockets
-#    affiliation_url: https://example.com/spacelysprokets
 date: "`r Sys.Date()`"
 output: distill::distill_article
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
+
+library(rvest)
+library(htmltools)
+
+create_preview_card <- function(url) {
+  # Scrape the page HTML safely
+  page <- tryCatch(read_html(url), error = function(e) NULL)
+  if (is.null(page)) return(tags$a(href = url, url))
+  
+  # Helper to extract Open Graph meta content
+  get_og <- function(property) {
+    val <- page %>%
+      html_element(sprintf("meta[property='og:%s']", property)) %>%
+      html_attr("content")
+    if (is.na(val)) "" else val
+  }
+  
+  title <- get_og("title")
+  if (title == "") title <- page %>% html_element("title") %>% html_text(trim = TRUE)
+  desc  <- get_og("description")
+  img   <- get_og("image")
+  domain <- gsub("^https?://([^/]+).*", "\\1", url)
+  
+  # Manually set photo for joan ehrenfeld award
+  if (grepl("https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/", url, fixed = TRUE)) {
+    img <- "images/esa_shot.jpeg"
+  }
+# Manually set photo for GCA award
+  if (grepl("https://www.gcamerica.org/publications/publicationdetails/pid/10190", url, fixed = TRUE)) {
+    img <- "images/gca_cover.png"
+  }
+  
+  # Build the styled HTML card
+  tags$a(
+    href = url,
+    target = "_blank",
+    style = "text-decoration: none; color: inherit; display: block; max-width: 500px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: sans-serif; margin: 16px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05);",
+    if (img != "") tags$img(src = img, style = "width: 100%; height: 250px; object-fit: cover; display: block;"),
+    tags$div(
+      style = "padding: 12px 16px; background: #fff;",
+      tags$div(style = "font-size: 12px; color: #666; text-transform: uppercase; margin-bottom: 4px;", domain),
+      tags$div(style = "font-size: 16px; font-weight: bold; color: #111; margin-bottom: 6px;", title),
+      if (desc != "") tags$div(style = "font-size: 14px; color: #444; line-height: 1.4;", desc)
+    )
+  )
+}
 ```
 
 ## Posters
@@ -30,33 +69,34 @@ knitr::include_graphics("files/BES_Poster.pdf")
 ```
 
 ## Blog Posts
-[You smell like you might eat me! How ladybeetle stink can fix your aphid problems](https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid){target="_blank"}
+### <a href="https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid" target="_blank">"You smell like you might eat me! How ladybeetle stink can fix your aphid problems"</a>
 ```{r, echo=FALSE}
-knitr::include_url("https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid", height = "400px")
+create_preview_card("https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid")
 ```
 
-[Predicting the Insecticide Sensitivity of Endangered Beetle Species](https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species){target="_blank"}
+### ["Predicting the Insecticide Sensitivity of Endangered Beetle Species"](https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species){target="_blank"}
 ```{r, echo=FALSE}
-knitr::include_url("https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species", height = "400px")
+create_preview_card("https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species")
 ```
 
-[A Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat](https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers){target="_blank"}
+### ["A Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat"](https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers){target="_blank"}
 ```{r, echo=FALSE}
-knitr::include_url("https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers", height = "400px")
+create_preview_card("https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers")
 ```
+
 
 ## Media coverage
-[Schaefer named a Maryland Forestry Foundation Mel Noland Fellow](https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow){target="_blank"}
+### [Schaefer named a Maryland Forestry Foundation Mel Noland Fellow](https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow){target="_blank"}
 ```{r, echo=FALSE}
-knitr::include_url("https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow", height = "400px")
+create_preview_card("https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow")
 ```
 
-[GCA Scholars Report: 2026](https://www.gcamerica.org/publications/publicationdetails/pid/10190){target="_blank"}
+### [GCA Scholars Report: 2026 (page 31)](https://www.gcamerica.org/publications/publicationdetails/pid/10190){target="_blank"}
 ```{r, echo=FALSE}
-knitr::include_url("https://www.gcamerica.org/publications/publicationdetails/pid/10190", height = "400px")
+create_preview_card("https://www.gcamerica.org/publications/publicationdetails/pid/10190")
 ```
 
-[Ehrenfeld Award 2025](https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/){target="_blank"}
+### [Ehrenfeld Award 2025](https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/){target="_blank"}
 ```{r, echo=FALSE}
-knitr::include_url("(https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/", height = "400px")
+create_preview_card("https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/")
 ```

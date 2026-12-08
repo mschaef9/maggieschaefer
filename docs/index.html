@@ -737,7 +737,7 @@ d-byline {
 d-appendix {
 --heading-size: 15px;
 --heading-color: #274060;
---text-size: 0.8em;
+--text-size: 20px;
 --text-color: #0C141D;
 }
 
@@ -767,22 +767,47 @@ color: #274060;
 font-size: 50px;
 }
 
-.btn-outline-dark {
-background-color: transparent; color: #274060;
-border: 1px solid;
-border-color: #274060;
+.btn-outline-dark,
+.btn-outline-light {
+background-color: transparent !important; color: #274060 !important;
+border: 1px solid #274060 !important;
 }
-.btn-outline-dark:hover {
-background-color: #274060;
-border-color: #274060;
-color: #EDF7F6;
+
+.btn-outline-dark:hover,
+.btn-outline-dark:active,
+.btn-outline-dark:focus,
+.btn-outline-light:hover,
+.btn-outline-light:active,
+.btn-outline-light:focus {
+background-color: #274060 !important;
+border-color: #274060 !important;
+color: #EDF7F6 !important;
 }
 
 a {
 color: #335C81;
 }
-a:hover {
-color: #274060;
+
+a:hover,
+a:active,
+a:focus {
+color: #274060; 
+text-decoration: underline;
+}
+d-article a,
+d-article a:visited,
+d-article a:link,
+d-article p a,
+d-article li a {
+color: #335C81 !important;
+border-bottom: none !important; 
+text-decoration: none !important;
+}
+d-article a:hover,
+d-article a:active,
+d-article a:focus {
+color: #274060 !important;
+border-bottom: 1px solid #274060 !important; 
 }</style>
           <style type="text/css">
 
@@ -996,8 +1021,8 @@ document.addEventListener('DOMContentLoaded', function(e) {
       </div>
       <div class="row mb-5">
         <div class="col">
-          <div id="bio" class="section level2">
-          <h2>Bio</h2>
+          <div id="about-me" class="section level2">
+          <h2>About Me</h2>
           <p>I am a Master’s student in the Entomology department at
           University of Maryland, College Park, in
           <a href="https://www.karinburghardt.com/" target="_blank">Karin
@@ -1052,8 +1077,8 @@ document.addEventListener('DOMContentLoaded', function(e) {
               </div>
             </div>
             <div class="mt-4 mb-5 mx-2">
-              <div id="bio" class="section level2">
-              <h2>Bio</h2>
+              <div id="about-me" class="section level2">
+              <h2>About Me</h2>
               <p>I am a Master’s student in the Entomology department at
               University of Maryland, College Park, in
               <a href="https://www.karinburghardt.com/" target="_blank">Karin
