@@ -1,0 +1,17 @@
+name: "."
+title: "Maggie Schaefer"
+description: |
+  Maggie Schaefer
+output_dir: "docs"
+theme: website_theme.css
+navbar:
+  right:
+    - text: "Research"
+      href: research.html
+    - text: "Publications"
+      href: publications.html
+    - text: "Teaching"
+      href: teaching.html
+    - text: "Service"
+      href: service.html
+output: distill::distill_article

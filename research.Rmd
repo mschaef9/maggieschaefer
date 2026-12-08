@@ -1,0 +1,40 @@
+---
+title: "Research"
+#description: |
+#  A new article created using the Distill format.
+#author:
+#  - name: Nora Jones 
+#    url: https://example.com/norajones
+#    affiliation: Spacely Sprockets
+#    affiliation_url: https://example.com/spacelysprokets
+date: "`r Sys.Date()`"
+output: distill::distill_article
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<i>Funding: UMD Grand Challenges; USDA NIFA McIntire-Stennis; Garden Club of America; Maryland Forestry Foundation</i>
+
+## Research Summary
+
+The more we examine the effects of green space and trees in cities, the more we
+understand how important they are for the physical and mental wellbeing of the 
+citizens living in urban areas. With this understanding of their importance, it 
+becomes critical to make sure that the trees have a future of continued health, 
+and the services they provide are accessible to all people. Many cities have 
+created tree canopy goals, aiming to reach higher coverage over the entire city 
+by planting trees. However, these trees must survive to maturity to provide 
+ecosystem benefits for citizens.
+
+I look at how street trees in cities provide habitats for insects, and how the trees are influenced by changes in insect populations across environmental gradients. I do this by directly measuring health of and insect presence on different tree species in redlined and non-redlined neighborhoods. The goal is to see if certain, newly planted native species are better suited for urban environments, and to see if there is a difference in that sutibility across historical segregation.
+
+My work with the people and city of Baltimore reminds me of why I am so passionate about urban ecology as both a field of study and as a unique ecosystem. The complicated relationship between organisms, and how people fit into those interactions is, to me, the core of ecology’s strength complicated questions. Cities are, by definition, the areas most changed by humans. How the features of a landscape, altered on such an accelerated scale, can affect how insects and plants interact with their environment, and each other, can answer broader questions about ecosystem interactions. 
+
+In attempting to answer these questions, use mapping and statistical software, as well as data analysis. I also work with other researchers and non-profit groups that operate in Baltimore, to better provide access to my research where it will be most helpful to the citizens living there.
+
+
+```{r echo=FALSE, out.width="49%"}
+knitr::include_graphics(c("images/field_shot2.jpg","images/field_shot.jpeg"))
+```

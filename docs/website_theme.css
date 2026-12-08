@@ -1,0 +1,112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+/* base variables */
+
+/* Edit the CSS properties in this file to create a custom
+   Distill theme. Only edit values in the right column
+   for each row; values shown are the CSS defaults.
+   To return any property to the default,
+   you may set its value to: unset
+   All rows must end with a semi-colon.                      */
+
+/* Optional: embed custom fonts here with `@import`          */
+/* This must remain at the top of this file.                 */
+
+
+
+html {
+  /*-- Main font sizes --*/
+  --title-size:      50px;
+  --body-size:       20px;
+  --code-size:       14px;
+  --aside-size:      12px;
+  --fig-cap-size:    13px;
+  /*-- Main font colors --*/
+  --title-color:     #274060;
+  --header-color:    #274060;
+  --body-color:      #0C141D;
+  --aside-color:     #0C141D;
+  --fig-cap-color:   #0C141D;
+  /*-- Specify custom fonts ~~~ must be imported above   --*/
+  --heading-font:    sans-serif;
+  --mono-font:       "Atkinson Hyperlegible";
+  --body-font:       sans-serif;
+  --navbar-font:     sans-serif;  /* websites + blogs only */
+}
+
+/*-- ARTICLE METADATA --*/
+d-byline {
+  --heading-size:    0.6rem;
+  --heading-color:   #274060;
+  --body-size:       0.8rem;
+  --body-color:      #274060;
+}
+
+/*-- ARTICLE TABLE OF CONTENTS --*/
+.d-contents {
+  --heading-size:    18px;
+  --contents-size:   13px;
+}
+
+/*-- ARTICLE APPENDIX --*/
+d-appendix {
+  --heading-size:    15px;
+  --heading-color:   #274060;
+  --text-size:       0.8em;
+  --text-color:      #0C141D;
+}
+
+/*-- WEBSITE HEADER + FOOTER --*/
+/* These properties only apply to Distill sites and blogs  */
+
+.distill-site-header {
+  --title-size:       30px;
+  --text-color:       #EDF7F6;
+  --text-size:        27px;
+  --hover-color:      #EDF7F6;
+  --bkgd-color:       #274060;
+}
+
+.distill-site-footer {
+  --text-color:       #EDF7F6;
+  --text-size:        27px;
+  --hover-color:      #EDF7F6;
+  --bkgd-color:       #274060;
+}
+
+/*-- Additional custom styles --*/
+/* Add any additional CSS rules below                      */
+
+/*change background color*/
+body, d-article {
+  background-color: #EDF7F6;
+}
+
+/*change name header to be bigger and blue*/
+h1 {
+  color: #274060;
+  font-size: 50px;
+}
+
+/*change buttons on homepage*/
+.btn-outline-dark {
+    background-color: transparent; 
+    color: #274060;
+    border: 1px solid;
+    border-color: #274060;
+}
+
+.btn-outline-dark:hover {
+    background-color: #274060;
+    border-color: #274060;
+    color: #EDF7F6;
+}
+
+/*change url color */
+a {
+  color: #335C81;
+}
+
+a:hover {
+  color: #274060;
+}

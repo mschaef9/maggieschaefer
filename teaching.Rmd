@@ -1,0 +1,44 @@
+---
+title: "Teaching"
+date: "`r Sys.Date()`"
+output: distill::distill_article
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+The landscape of teaching has changed drastically in the last few years, but more importantly so has the way students learn. Studies have found that students simultaneously fear that AI use will harm their learning and still use it regularly (Bastani et al., 2025). To me, this shows a critical lack of confidence within a student in their ability to succeed. My focus with teaching is to make work personal for students so they feel motivated to do it, as well as gradually build up confidence in students so they feel capable of finding answers.
+Rather than ensure my students know and remember everything, my objective as a teacher is for my students to feel confident in their abilities and take knowledge with them. We do not remember every fact we learned, but we do remember those that spoke to us, as well as the confidence and skills we gained. Leaving a biology class with the knowledge that you <i>can</i> learn material and you <i>want</i> to learn is as important to future success as knowing concrete facts. 
+
+TEACHING EXPERIENCE
+Lab Instructor for Principles of Biology Laboratory (College Park, MD)	Fall 2026
+●	Created teaching materials and directed lab activities
+●	Introduced students to experimental design, basic applied statistics, use of lab equipment, and safe laboratory procedure
+●	 Taught and graded two sections (47 total students)
+
+Guest Lecturer: Insect Pests of Ornamentals and Turf (College Park, MD)	Fall 2025
+●	Introduced upper-level undergraduates to urban entomology
+●	Developed learning goals
+●	Assessed learning using an active learning based activity (23 students)
+
+Lab Instructor for Plant and Animal Biology (Kalamazoo, MI)	Winter 2020
+●	Assisted in teaching the lab portion of the class
+●	Held office hours for students as a writing instructor
+●	Graded lab reports and other assignments for one section (20 students)
+
+PROFESSIONAL DEVELOPMENT
+Biological Sciences Teaching and Learning in Higher Education Student (College Park, MD)	  Fall 2025
+●	Learned teaching theory for scientific education
+●	Developed active learning techniques for effective teaching
+●	Focused on alternative teaching for student engagement and material retention
+
+Supporting Neurodiverse Learners Workshop (College Park, MD)	Spring 2026
+●	Learned about neurodivergence and how it impacts students
+●	Developed how to apply an asset-based perspective of neurodiversity to teaching
+●	Received training on how to identify and plan for classroom strategies to support neurodivergent students
+
+
+
+
+

@@ -1,0 +1,32 @@
+---
+title: "Service"
+#description: |
+#  A new article created using the Distill format.
+#author:
+#  - name: Nora Jones 
+#    url: https://example.com/norajones
+#    affiliation: Spacely Sprockets
+#    affiliation_url: https://example.com/spacelysprokets
+date: "`r Sys.Date()`"
+output: distill::distill_article
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## ESO
+
+For the 2025-2025 school year, I was the social chair of the Entomology Student Organization. In that time, I organized two major departmental gatherings for the Entomology department, as well as many smaller gatherings for students, staff, and faculty.
+
+```{r echo=FALSE, out.width="100%"}
+knitr::include_graphics("images/eso_shot.jpg")
+```
+
+## Insect Zoo
+
+I frequently volunteer with the Insect Zoo at the University of Maryland College Park, attending events at nature centers, elementary schools, and even local events on campus.
+
+```{r echo=FALSE, out.width="100%"}
+knitr::include_graphics("images/outreach+kelsey.jpg")
+```

@@ -1,0 +1,62 @@
+---
+title: "Publications"
+#description: |
+# A new article created using the Distill format.
+#author:
+#  - name: Nora Jones 
+#    url: https://example.com/norajones
+#    affiliation: Spacely Sprockets
+#    affiliation_url: https://example.com/spacelysprokets
+date: "`r Sys.Date()`"
+output: distill::distill_article
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Posters
+
+```{r echo=FALSE, out.width="100%", out.height="600px"}
+knitr::include_graphics("files/Riley_poster.pdf")
+```
+
+```{r echo=FALSE, out.width="100%", out.height="600px"}
+knitr::include_graphics("files/MAES_poster.pdf")
+```
+
+```{r echo=FALSE, out.width="100%", out.height="600px"}
+knitr::include_graphics("files/BES_Poster.pdf")
+```
+
+## Blog Posts
+[You smell like you might eat me! How ladybeetle stink can fix your aphid problems](https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid){target="_blank"}
+```{r, echo=FALSE}
+knitr::include_url("https://entomology.umd.edu/news-events/news/seminar-blog-you-smell-you-might-eat-me-how-ladybeetle-stink-can-fix-your-aphid", height = "400px")
+```
+
+[Predicting the Insecticide Sensitivity of Endangered Beetle Species](https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species){target="_blank"}
+```{r, echo=FALSE}
+knitr::include_url("https://entomology.umd.edu/news-events/news/predicting-insecticide-sensitivity-endangered-beetle-species", height = "400px")
+```
+
+[A Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat](https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers){target="_blank"}
+```{r, echo=FALSE}
+knitr::include_url("https://entomology.umd.edu/news-events/news/career-through-public-engagement-and-science-alumna-dr-holly-menningers", height = "400px")
+```
+
+## Media coverage
+[Schaefer named a Maryland Forestry Foundation Mel Noland Fellow](https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow){target="_blank"}
+```{r, echo=FALSE}
+knitr::include_url("https://entomology.umd.edu/news-events/news/schaefer-named-maryland-forestry-foundation-mel-noland-fellow", height = "400px")
+```
+
+[GCA Scholars Report: 2026](https://www.gcamerica.org/publications/publicationdetails/pid/10190){target="_blank"}
+```{r, echo=FALSE}
+knitr::include_url("https://www.gcamerica.org/publications/publicationdetails/pid/10190", height = "400px")
+```
+
+[Ehrenfeld Award 2025](https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/){target="_blank"}
+```{r, echo=FALSE}
+knitr::include_url("(https://esa.org/urbanecology/ehrenfeld-award/ehrenfeld-award-2025/", height = "400px")
+```

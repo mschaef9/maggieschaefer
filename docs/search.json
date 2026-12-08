@@ -1,0 +1,60 @@
+{
+  "articles": [
+    {
+      "path": "climate_adaptation.html",
+      "title": "Climate Adaptation",
+      "author": [],
+      "date": "`r Sys.Date()`",
+      "contents": "\r\nContributors\r\nFunding\r\nResearch Summary\r\nPictures\r\n\r\n\r\n\r\n",
+      "last_modified": "2026-12-07T01:54:28-05:00"
+    },
+    {
+      "path": "index.html",
+      "title": "Maggie Schaefer",
+      "author": [],
+      "contents": "\r\n\r\n          \r\n          \r\n          Maggie Schaefer\r\n          \r\n          \r\n          Research\r\n          Publications\r\n          Teaching\r\n          Service\r\n          ☰\r\n          \r\n          \r\n      \r\n        \r\n          Maggie Schaefer\r\n          \r\n            \r\n                \r\n                  \r\n                    CV\r\n                  \r\n                \r\n              \r\n                            \r\n                \r\n                  \r\n                    ORCID\r\n                  \r\n                \r\n              \r\n                          \r\n        \r\n\r\n        \r\n          \r\n      \r\n      \r\n        \r\n          \r\n          Bio\r\n          I am a Master’s student in the Entomology department at\r\n          University of Maryland, College Park, in\r\n          Karin\r\n          Burghardt’s Lab where I study urban tree ecology. I am\r\n          interested in looking at the health of street trees and the\r\n          communities of insects that live on them to see how the\r\n          relationship between these trees and their insect populations\r\n          using them as a host changes across urbanization gradients. I\r\n          initially graduated from Kalamazoo College, Michigan with\r\n          degrees in Biology and English. I studied butterfly eclosion\r\n          in captivity, and have since worked in native butterfly\r\n          rearing, prairie restoration, and algae production. For the\r\n          future, I am interested in pursuing a doctoral degree and a\r\n          career teaching and communicating science.\r\n          \r\n        \r\n      \r\n    \r\n\r\n    \r\n      \r\n        \r\n          \r\n            \r\n              \r\n            \r\n              Maggie Schaefer\r\n            \r\n            \r\n              \r\n                \r\n                                    \r\n                    \r\n                      CV\r\n                    \r\n                  \r\n                                    \r\n                    \r\n                      ORCID\r\n                    \r\n                  \r\n                                  \r\n              \r\n            \r\n            \r\n              \r\n              Bio\r\n              I am a Master’s student in the Entomology department at\r\n              University of Maryland, College Park, in\r\n              Karin\r\n              Burghardt’s Lab where I study urban tree ecology. I am\r\n              interested in looking at the health of street trees and\r\n              the communities of insects that live on them to see how\r\n              the relationship between these trees and their insect\r\n              populations using them as a host changes across\r\n              urbanization gradients. I initially graduated from\r\n              Kalamazoo College, Michigan with degrees in Biology and\r\n              English. I studied butterfly eclosion in captivity, and\r\n              have since worked in native butterfly rearing, prairie\r\n              restoration, and algae production. For the future, I am\r\n              interested in pursuing a doctoral degree and a career\r\n              teaching and communicating science.\r\n              \r\n            \r\n        \r\n      \r\n    \r\n\r\n    \r\n    \r\n    ",
+      "last_modified": "2026-12-07T01:54:35-05:00"
+    },
+    {
+      "path": "publications.html",
+      "title": "Publications",
+      "author": [],
+      "date": "`r Sys.Date()`",
+      "contents": "\r\nPosters\r\n\r\n\r\n\r\n\r\n\r\n\r\nBlog Posts\r\nYou smell like you might eat me! How ladybeetle stink can fix your aphid problems\r\n\r\n\r\n\r\n\r\nPredicting the Insecticide Sensitivity of Endangered Beetle Species\r\n\r\n\r\n\r\n\r\nA Career through Public Engagement and Science: Alumna Dr. Holly Menninger’s reflections at the University of Maryland Entomology Retreat\r\n\r\n\r\n\r\n\r\nMedia coverage\r\nSchaefer named a Maryland Forestry Foundation Mel Noland Fellow\r\n\r\n\r\n\r\n\r\nGCA Scholars Report: 2026\r\n\r\n\r\n\r\n\r\nEhrenfeld Award 2025\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+      "last_modified": "2026-12-07T01:54:39-05:00"
+    },
+    {
+      "path": "redlining.html",
+      "title": "Insects, Trees, and Redlining",
+      "author": [],
+      "date": "`r Sys.Date()`",
+      "contents": "\r\n\r\n\r\n\r\n",
+      "last_modified": "2026-12-07T01:54:42-05:00"
+    },
+    {
+      "path": "research.html",
+      "title": "Research",
+      "author": [],
+      "date": "`r Sys.Date()`",
+      "contents": "\r\nFunding: UMD Grand Challenges; USDA NIFA McIntire-Stennis; Garden Club of America; Maryland Forestry Foundation\r\nResearch Summary\r\nThe more we examine the effects of green space and trees in cities, the more we\r\nunderstand how important they are for the physical and mental wellbeing of the\r\ncitizens living in urban areas. With this understanding of their importance, it\r\nbecomes critical to make sure that the trees have a future of continued health,\r\nand the services they provide are accessible to all people. Many cities have\r\ncreated tree canopy goals, aiming to reach higher coverage over the entire city\r\nby planting trees. However, these trees must survive to maturity to provide\r\necosystem benefits for citizens.\r\nI look at how street trees in cities provide habitats for insects, and how the trees are influenced by changes in insect populations across environmental gradients. I do this by directly measuring health of and insect presence on different tree species in redlined and non-redlined neighborhoods. The goal is to see if certain, newly planted native species are better suited for urban environments, and to see if there is a difference in that sutibility across historical segregation.\r\nMy work with the people and city of Baltimore reminds me of why I am so passionate about urban ecology as both a field of study and as a unique ecosystem. The complicated relationship between organisms, and how people fit into those interactions is, to me, the core of ecology’s strength complicated questions. Cities are, by definition, the areas most changed by humans. How the features of a landscape, altered on such an accelerated scale, can affect how insects and plants interact with their environment, and each other, can answer broader questions about ecosystem interactions.\r\nIn attempting to answer these questions, use mapping and statistical software, as well as data analysis. I also work with other researchers and non-profit groups that operate in Baltimore, to better provide access to my research where it will be most helpful to the citizens living there.\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+      "last_modified": "2026-12-07T01:54:45-05:00"
+    },
+    {
+      "path": "service.html",
+      "title": "Service",
+      "author": [],
+      "date": "`r Sys.Date()`",
+      "contents": "\r\nESO\r\nFor the 2025-2025 school year, I was the social chair of the Entomology Student Organization. In that time, I organized two major departmental gatherings for the Entomology department, as well as many smaller gatherings for students, staff, and faculty.\r\n\r\n\r\n\r\nInsect Zoo\r\nI frequently volunteer with the Insect Zoo at the University of Maryland College Park, attending events at nature centers, elementary schools, and even local events on campus.\r\n\r\n\r\n\r\n\r\n\r\n\r\n",
+      "last_modified": "2026-12-07T01:54:48-05:00"
+    },
+    {
+      "path": "teaching.html",
+      "title": "Teaching",
+      "author": [],
+      "date": "`r Sys.Date()`",
+      "contents": "\r\nThe landscape of teaching has changed drastically in the last few years, but more importantly so has the way students learn. Studies have found that students simultaneously fear that AI use will harm their learning and still use it regularly (Bastani et al., 2025). To me, this shows a critical lack of confidence within a student in their ability to succeed. My focus with teaching is to make work personal for students so they feel motivated to do it, as well as gradually build up confidence in students so they feel capable of finding answers.\r\nRather than ensure my students know and remember everything, my objective as a teacher is for my students to feel confident in their abilities and take knowledge with them. We do not remember every fact we learned, but we do remember those that spoke to us, as well as the confidence and skills we gained. Leaving a biology class with the knowledge that you can learn material and you want to learn is as important to future success as knowing concrete facts.\r\nTEACHING EXPERIENCE\r\nLab Instructor for Principles of Biology Laboratory (College Park, MD) Fall 2026\r\n● Created teaching materials and directed lab activities\r\n● Introduced students to experimental design, basic applied statistics, use of lab equipment, and safe laboratory procedure\r\n● Taught and graded two sections (47 total students)\r\nGuest Lecturer: Insect Pests of Ornamentals and Turf (College Park, MD) Fall 2025\r\n● Introduced upper-level undergraduates to urban entomology\r\n● Developed learning goals\r\n● Assessed learning using an active learning based activity (23 students)\r\nLab Instructor for Plant and Animal Biology (Kalamazoo, MI) Winter 2020\r\n● Assisted in teaching the lab portion of the class\r\n● Held office hours for students as a writing instructor\r\n● Graded lab reports and other assignments for one section (20 students)\r\nPROFESSIONAL DEVELOPMENT\r\nBiological Sciences Teaching and Learning in Higher Education Student (College Park, MD) Fall 2025\r\n● Learned teaching theory for scientific education\r\n● Developed active learning techniques for effective teaching\r\n● Focused on alternative teaching for student engagement and material retention\r\nSupporting Neurodiverse Learners Workshop (College Park, MD) Spring 2026\r\n● Learned about neurodivergence and how it impacts students\r\n● Developed how to apply an asset-based perspective of neurodiversity to teaching\r\n● Received training on how to identify and plan for classroom strategies to support neurodivergent students\r\n\r\n\r\n\r\n",
+      "last_modified": "2026-12-07T01:54:50-05:00"
+    }
+  ],
+  "collections": []
+}

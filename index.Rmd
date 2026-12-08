@@ -1,0 +1,24 @@
+---
+title: "Maggie Schaefer"
+image: "images/Headshot.jpeg"
+links:
+  - label: CV
+    url: 'files/MSchaefer_CV.pdf target="_blank"'
+  - label: ORCID
+    url: 'https://orcid.org/0009-0001-6431-4872 target="_blank"'
+output:
+  postcards::solana
+site: distill::distill_website
+---
+
+## Bio
+
+I am a Master’s student in the Entomology department at University of Maryland, College Park, in <a href="https://www.karinburghardt.com/" target="_blank">Karin Burghardt's Lab</a> where I study urban tree ecology. I am interested in looking at the health of street trees and the communities of insects that live on them to see how the relationship between these trees and their insect populations using them as a host changes across urbanization gradients. I initially graduated from Kalamazoo College, Michigan with degrees in Biology and English. I studied butterfly eclosion in captivity, and have since worked in native butterfly rearing, prairie restoration, and algae production. For the future, I am interested in pursuing a doctoral degree and a career teaching and communicating science.
+
+<script>
+  document.querySelectorAll('a[href$=".pdf"]').forEach(link => {
+    link.setAttribute('target', '_blank');
+    link.setAttribute('rel', 'noopener noreferrer');
+  });
+</script>
+
