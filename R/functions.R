@@ -1,0 +1,9 @@
+last_updated <- function() {
+  return(htmltools::span(
+    paste0(
+      'Last updated on ',
+      format(Sys.Date(), format="%B %d, %Y")
+    ),
+    style = "font-size:0.8rem;")
+  )
+}
