@@ -1,10 +1,12 @@
 ---
 title: "Maggie Schaefer"
-image: "images/Headshot.jpeg"
+image: "images/Headshot.JPEG"
 links:
   - label: CV
     url: 'files/MSchaefer_CV.pdf target="_blank"'
-  - label: ORCID
+  - label: <i class="fa-brands fa-linkedin"></i> LinkedIn
+    url: 'https://www.linkedin.com/in/margaret-schaefer-326886105/ target="_blank"'
+  - label: <i class="fa-brands fa-orcid"></i> ORCiD
     url: 'https://orcid.org/0009-0001-6431-4872 target="_blank"'
 output:
   postcards::solana
@@ -15,10 +17,78 @@ site: distill::distill_website
 
 I am a Master’s student in the Entomology department at University of Maryland, College Park, in <a href="https://www.karinburghardt.com/" target="_blank">Karin Burghardt's Lab</a> where I study urban tree ecology. I am interested in looking at the health of street trees and the communities of insects that live on them to see how the relationship between these trees and their insect populations using them as a host changes across urbanization gradients. I initially graduated from Kalamazoo College, Michigan with degrees in Biology and English. I studied butterfly eclosion in captivity, and have since worked in native butterfly rearing, prairie restoration, and algae production. For the future, I am interested in pursuing a doctoral degree and a career teaching and communicating science.
 
-<script>
-  document.querySelectorAll('a[href$=".pdf"]').forEach(link => {
-    link.setAttribute('target', '_blank');
-    link.setAttribute('rel', 'noopener noreferrer');
-  });
-</script>
+You can reach me at [mschaef9@umd.edu](mailto:mschaef9@umd.edu).
 
+<style>
+  /* 1. Remove outer wrapper borders/backgrounds in Solana's mobile container */
+  .d-lg-none .list-group,
+  .d-md-none .list-group,
+  .d-sm-none .list-group,
+  .list-group-item {
+    border: none !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  /* 2. Kill Distill's blue hover underline (border-bottom, text-decoration, AND ::after) on ALL <a> tags wrapping buttons */
+  a.btn,
+  .btn-group-vertical a,
+  .list-group a,
+  .d-lg-none a,
+  .d-md-none a,
+  .d-sm-none a,
+  a.btn:hover,
+  .btn-group-vertical a:hover,
+  .list-group a:hover,
+  .d-lg-none a:hover,
+  .d-md-none a:hover,
+  .d-sm-none a:hover {
+    border: none !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
+    background-color: transparent !important;
+  }
+
+  /* Disable any pseudo-element underline Distill injects on hover */
+  a.btn::after,
+  .list-group a::after,
+  .d-lg-none a::after,
+  .d-md-none a::after,
+  button::after {
+    content: none !important;
+    display: none !important;
+  }
+
+  /* 3. Single border & color strictly on the <button> elements */
+  .btn-outline-dark,
+  .btn-group-vertical button,
+  .list-group button,
+  .d-lg-none button,
+  .d-md-none button,
+  .d-sm-none button {
+    background-color: transparent !important;
+    color: #274060 !important;
+    border: 1px solid #274060 !important;
+    border-radius: 4px !important;
+    text-decoration: none !important;
+  }
+
+  /* 4. Hover & Tap states */
+  .btn-outline-dark:hover,
+  .btn-outline-dark:active,
+  .btn-outline-dark:focus,
+  .btn-group-vertical button:hover,
+  .list-group button:hover,
+  .d-lg-none button:hover,
+  .d-lg-none button:active,
+  .d-lg-none button:focus,
+  .d-md-none button:hover,
+  .d-md-none button:active,
+  .d-md-none button:focus,
+  .d-sm-none button:hover {
+    background-color: #274060 !important;
+    border-color: #274060 !important;
+    color: #EDF7F6 !important;
+    text-decoration: none !important;
+  }
+</style>

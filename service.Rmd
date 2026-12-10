@@ -17,10 +17,10 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ## ESO
 
-For the 2025-2025 school year, I was the social chair of the Entomology Student Organization. In that time, I organized two major departmental gatherings for the Entomology department, as well as many smaller gatherings for students, staff, and faculty.
+For the 2025-2025 school year, I was elected as the social chair of the Entomology Student Organization (ESO). In that time, I organized two major departmental gatherings for the Entomology department, as well as many smaller gatherings for students, staff, and faculty.
 
 ```{r echo=FALSE, out.width="100%"}
-knitr::include_graphics("images/eso_shot.jpg")
+knitr::include_graphics("images/eso_shot.JPG")
 ```
 
 ## Insect Zoo
@@ -28,5 +28,5 @@ knitr::include_graphics("images/eso_shot.jpg")
 I frequently volunteer with the Insect Zoo at the University of Maryland College Park, attending events at nature centers, elementary schools, and even local events on campus.
 
 ```{r echo=FALSE, out.width="100%"}
-knitr::include_graphics("images/outreach_kelsey.jpg")
+knitr::include_graphics("images/outreach_kelsey.JPG")
 ```
